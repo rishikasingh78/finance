@@ -2,9 +2,8 @@
 
 Finances is a modern **personal finance dashboard** that helps users track income, manage expenses, analyze spending patterns, and stay within budget — all in a clean and interactive interface.
 
-finances26.netlify.app
 ---
-
+finances26.netlify.app
 ## 🚀 Features
 
 ### 📊 Dashboard Overview
